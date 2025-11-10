@@ -1,0 +1,8 @@
+# ignore png files
+*.png
+# ignore pdf files
+*.pdf
+test.ipynb
+SR_GAN (1).ipynb
+/models/
+/dataset/
